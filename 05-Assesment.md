@@ -74,33 +74,3 @@ group by c.customer_id, c.country_id
 order by total_belanja desc;
 
 ```
-
-### Soal 6
-
-```sql
-<isi jawaban disini>
-```
-
-### Soal 7
-
-```sql
-<isi jawaban disini>
-```
-
-### Soal 8
-
-```sql
-<isi jawaban disini>
-```
-
-### Soal 9
-
-```sql
-<isi jawaban disini>
-```
-
-### Soal 10
-
-```sql
-<isi jawaban disini>
-```
