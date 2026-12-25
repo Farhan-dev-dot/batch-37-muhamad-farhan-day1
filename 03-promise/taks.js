@@ -200,9 +200,12 @@ async function generatePayroll(idKaryawan, periode) {
   ]);
 
   const gajiKotor = emp.salary + perjalananDinas + kesehatan.totalPenggantian;
+  console.log("kotor", gajiKotor);
 
   const gajiBersih =
     gajiKotor - (absensi.potongan + kesehatan.bpjsKesehatan + pajak);
+
+  console.log("bersih", gajiBersih);
   // const gajiBersih =
   //   emp.salary -
   //   absensi.potongan -
