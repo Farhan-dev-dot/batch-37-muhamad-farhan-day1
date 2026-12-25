@@ -1,0 +1,561 @@
+{
+  "info": {
+    "_postman_id": "958859fd-0293-4b51-9c59-7ebde6b3c449",
+    "name": "HR-NODEJS",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "31104244"
+  },
+  "item": [
+    {
+      "name": "Departments",
+      "item": [
+        {
+          "name": "FindAll",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_hr_url}}/api/hr/departments-base/",
+              "host": [
+                "{{base_hr_url}}"
+              ],
+              "path": [
+                "api",
+                "hr",
+                "departments-base",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "FindById",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_dev_url}}/api/departments/1",
+              "host": [
+                "{{base_dev_url}}"
+              ],
+              "path": [
+                "api",
+                "departments",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"departmentName\": \"DEVOPS\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_dev_url}}/api/departments/",
+              "host": [
+                "{{base_dev_url}}"
+              ],
+              "path": [
+                "api",
+                "departments",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"departmentId\": 12,\r\n    \"departmentName\": \"FUNY\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_dev_url}}/api/departments/12",
+              "host": [
+                "{{base_dev_url}}"
+              ],
+              "path": [
+                "api",
+                "departments",
+                "12"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_dev_url}}/api/departments/",
+              "host": [
+                "{{base_dev_url}}"
+              ],
+              "path": [
+                "api",
+                "departments",
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Regions",
+      "item": [
+        {
+          "name": "GetRegionCountries",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_dev_url}}/api/regions/countries/",
+              "host": [
+                "{{base_dev_url}}"
+              ],
+              "path": [
+                "api",
+                "regions",
+                "countries",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GetRegionLocation",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "CreateRegionCountries",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"regionId\": 2,\r\n    \"countries\": [\r\n        {\r\n            \"countryId\": \"DB\",\r\n            \"countryName\": \"dada\"\r\n        },\r\n        {\r\n            \"countryId\": \"FA\",\r\n            \"countryName\": \"FAFA\"\r\n        }\r\n    ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_dev_url}}/api/regions/countries/",
+              "host": [
+                "{{base_dev_url}}"
+              ],
+              "path": [
+                "api",
+                "regions",
+                "countries",
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Employees",
+      "item": [
+        {
+          "name": "GetEmployee",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"regionId\": 2,\r\n    \"countries\": [\r\n        {\r\n            \"countryId\": \"DB\",\r\n            \"countryName\": \"dada\"\r\n        },\r\n        {\r\n            \"countryId\": \"FA\",\r\n            \"countryName\": \"FAFA\"\r\n        }\r\n    ]\r\n}"
+            },
+            "url": {
+              "raw": "{{base_dev_url}}/api/employees/",
+              "host": [
+                "{{base_dev_url}}"
+              ],
+              "path": [
+                "api",
+                "employees",
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Signup",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"username\": \"diancp\",\r\n  \"email\": \"diancp79@gmail.com\",\r\n  \"password\": \"rahas1@XX\",\r\n  \"fullName\": \"diancp\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_dev_url}}/api/auth/signup",
+              "host": [
+                "{{base_dev_url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "signup"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"identifier\": \"diancp79@gmail.com\",\r\n  \"password\": \"rahas1@XX\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_dev_url}}/api/auth/login",
+              "host": [
+                "{{base_dev_url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "SendOTP",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"diancp79@gmail.com\",\r\n  \"purpose\": \"EMAIL_VERIFY\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_prod_url}}/api/auth/send-otp",
+              "host": [
+                "{{base_prod_url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "send-otp"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Verify-OTP",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"diancp79@gmail.com\",\r\n  \"otp\" : \"103118\",\r\n  \"purpose\": \"EMAIL_VERIFY\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_prod_url}}/api/auth/verify-otp",
+              "host": [
+                "{{base_prod_url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "verify-otp"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update-Password",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"diancp79@gmail.com\",\r\n  \"otp\" : \"891006\",\r\n  \"purpose\": \"EMAIL_VERIFY\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_dev_url}}/api/auth/update-password",
+              "host": [
+                "{{base_dev_url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "update-password"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "health",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://localhost/health",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "health"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GetUser",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_dev_url}}/api/auth/users",
+              "host": [
+                "{{base_dev_url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GetUser-Https",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://localhost/api/auth/users",
+              "protocol": "https",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "users"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Documents",
+      "item": [
+        {
+          "name": "UploadSingleFile",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{base_dev_url}}/api/documents/upload",
+              "host": [
+                "{{base_dev_url}}"
+              ],
+              "path": [
+                "api",
+                "documents",
+                "upload"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "GraphQL",
+      "item": [
+        {
+          "name": "New Request",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Grpc",
+      "item": []
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{jwt_token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_dev_url",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "jwt_token",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5YTMwYjkzYS1mY2U0LTRiNTctOGU0Mi1kYWEwOGVlMDMwMzUiLCJ1c2VybmFtZSI6ImRpYW5jcCIsImVtYWlsIjoiZGlhbmNwNzlAZ21haWwuY29tIiwiZnVsbE5hbWUiOiJkaWFuY3AiLCJyb2xlcyI6W10sInBlcm1pc3Npb25zIjpbXSwianRpIjoiNjIzNmYwMzUtODhkMC00M2QxLTkxYmUtNTgxZWM4OTk5ZDFiIiwiaWF0IjoxNzg0NDQwNDU1LCJleHAiOjE3ODQ0NDEzNTV9.8g_ejDtFDUzPm66SPG9sNmigDXKbh2DxBfyVZztq3hg"
+    },
+    {
+      "key": "base_prod_url",
+      "value": ""
+    }
+  ]
+}

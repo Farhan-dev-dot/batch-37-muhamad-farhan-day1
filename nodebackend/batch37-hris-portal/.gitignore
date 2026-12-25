@@ -1,0 +1,6 @@
+node_modules
+.env
+.env.example
+# Environment variables
+hris-backend/.env.local
+
